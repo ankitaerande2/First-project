@@ -1,3 +1,3 @@
 # First-project
-This my first repository
-Athore-Ankita
+This my first repository.
+Author-Ankita
